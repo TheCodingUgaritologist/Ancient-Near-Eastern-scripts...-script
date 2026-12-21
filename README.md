@@ -1,2 +1,5 @@
 # Ancient-Near-Easter-scripts...-script-
-Simple AppleScript program for simple encoding of Ancient Near Eastern language transliteration
+Simple AppleScript program for simple encoding of Ancient Near Eastern language transliteration.
+Interacts with the Mac version of MS Word. The algorithm is laughably brute-force-y, but it works for my purpose. Includes signs for Ugaritic, Hebrew, Akkadian, Phoenician, etc. – and Egyptian and Etruscan as an extra perk.
+Created for my own needs at work, to speed up my transliteration work. Handwritten, but used slight AI debugging help for a weird clipboard string encoding issue.
+Oh, and there's a shield for the divine name YHWH, so that it doesn't get filled with unvoiced pharyngeal fricatives by mistake!
